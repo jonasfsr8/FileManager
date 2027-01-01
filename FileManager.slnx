@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FileManager.api/FileManager.api.csproj" DisplayName="FileManager.Api" />
+  <Project Path="FileManager.Application/FileManager.Application.csproj" />
+  <Project Path="FileManager.Domain/FileManager.Domain.csproj" />
+  <Project Path="FileManager.Infrastructure/FileManager.Infrastructure.csproj" />
+  <Project Path="FileManager.Worker/FileManager.Worker.csproj" />
+</Solution>
